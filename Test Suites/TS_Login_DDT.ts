@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>TS_Login_DDT</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>10</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>false</rerunImmediately>
+   <testSuiteGuid>c3b1ec5e-f032-4d9d-9844-d4bfc2978d5b</testSuiteGuid>
+   <testCaseLink>
+      <guid>22171bec-3814-4934-9aa8-b2d98ecfaed2</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/TC_Login</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>a2f13937-9a58-4d51-abb2-09a29ecee3c0</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Data_SauceDemo</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>a2f13937-9a58-4d51-abb2-09a29ecee3c0</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>username</value>
+         <variableId>f85da3e4-e98e-40d2-8fb4-651d27183eb8</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>a2f13937-9a58-4d51-abb2-09a29ecee3c0</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>password</value>
+         <variableId>847bfc6c-3691-4b7d-b218-2a6314e52830</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

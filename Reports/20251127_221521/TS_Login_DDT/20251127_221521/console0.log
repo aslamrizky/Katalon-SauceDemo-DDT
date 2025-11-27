@@ -1,0 +1,90 @@
+2025-11-27 22:15:24.543 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/TS_Login_DDT
+2025-11-27 22:15:24.703 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Aslam Rizky
+2025-11-27 22:15:24.704 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = Katalon-SauceDemo-DDT
+2025-11-27 22:15:24.705 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = aslam - Aslamrf
+2025-11-27 22:15:24.705 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2025-11-27 22:15:24.706 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.9
+2025-11-27 22:15:24.708 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.3.2.0
+2025-11-27 22:15:25.420 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-27 22:15:25.420 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/TC_Login
+2025-11-27 22:15:25.468 INFO  c.k.katalon.core.main.TestCaseExecutor   - varUsername = standard_user
+2025-11-27 22:15:25.469 INFO  c.k.katalon.core.main.TestCaseExecutor   - varPassword = secret_sauce
+2025-11-27 22:15:25.851 DEBUG testcase.TC_Login                        - 1: openBrowser("")
+2025-11-27 22:15:26.117 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-11-27 22:15:26.180 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Nov 27, 2025 10:15:27 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 142, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 142
+2025-11-27 22:15:28.225 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = c87897b81a9f775ff2b69dd264c96fde
+2025-11-27 22:15:28.227 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 142.0.7444.176
+2025-11-27 22:15:28.227 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-11-27 22:15:28.229 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-11-27 22:15:28.239 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-11-27 22:15:28.307 DEBUG testcase.TC_Login                        - 2: navigateToUrl("https://www.saucedemo.com/")
+2025-11-27 22:15:29.016 DEBUG testcase.TC_Login                        - 3: setText(findTestObject("input_username"), varUsername)
+2025-11-27 22:15:31.283 DEBUG testcase.TC_Login                        - 4: setText(findTestObject("input_username"), varPassword)
+2025-11-27 22:15:32.114 DEBUG testcase.TC_Login                        - 5: click(findTestObject("btn_login"))
+2025-11-27 22:15:32.493 DEBUG testcase.TC_Login                        - 6: closeBrowser()
+2025-11-27 22:15:32.729 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/TC_Login
+2025-11-27 22:15:32.753 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-27 22:15:32.753 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/TC_Login
+2025-11-27 22:15:32.762 INFO  c.k.katalon.core.main.TestCaseExecutor   - varUsername = locked_out_user
+2025-11-27 22:15:32.763 INFO  c.k.katalon.core.main.TestCaseExecutor   - varPassword = secret_sauce
+2025-11-27 22:15:32.765 DEBUG testcase.TC_Login                        - 1: openBrowser("")
+2025-11-27 22:15:32.767 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-11-27 22:15:32.768 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Nov 27, 2025 10:15:33 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 142, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 142
+2025-11-27 22:15:33.822 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 5eb025fed0a5a469bc35f9e64b866518
+2025-11-27 22:15:33.823 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 142.0.7444.176
+2025-11-27 22:15:33.823 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-11-27 22:15:33.824 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-11-27 22:15:33.825 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-11-27 22:15:33.844 DEBUG testcase.TC_Login                        - 2: navigateToUrl("https://www.saucedemo.com/")
+2025-11-27 22:15:34.386 DEBUG testcase.TC_Login                        - 3: setText(findTestObject("input_username"), varUsername)
+2025-11-27 22:15:36.576 DEBUG testcase.TC_Login                        - 4: setText(findTestObject("input_username"), varPassword)
+2025-11-27 22:15:37.374 DEBUG testcase.TC_Login                        - 5: click(findTestObject("btn_login"))
+2025-11-27 22:15:37.777 DEBUG testcase.TC_Login                        - 6: closeBrowser()
+2025-11-27 22:15:37.986 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/TC_Login
+2025-11-27 22:15:37.998 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-27 22:15:37.999 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/TC_Login
+2025-11-27 22:15:38.009 INFO  c.k.katalon.core.main.TestCaseExecutor   - varUsername = problem_user
+2025-11-27 22:15:38.010 INFO  c.k.katalon.core.main.TestCaseExecutor   - varPassword = secret_sauce
+2025-11-27 22:15:38.011 DEBUG testcase.TC_Login                        - 1: openBrowser("")
+2025-11-27 22:15:38.013 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-11-27 22:15:38.015 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Nov 27, 2025 10:15:38 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 142, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 142
+2025-11-27 22:15:38.943 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = fe32e77d4d22531f2f36e720308cf7c5
+2025-11-27 22:15:38.944 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 142.0.7444.176
+2025-11-27 22:15:38.945 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-11-27 22:15:38.945 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-11-27 22:15:38.945 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-11-27 22:15:38.963 DEBUG testcase.TC_Login                        - 2: navigateToUrl("https://www.saucedemo.com/")
+2025-11-27 22:15:39.518 DEBUG testcase.TC_Login                        - 3: setText(findTestObject("input_username"), varUsername)
+2025-11-27 22:15:41.768 DEBUG testcase.TC_Login                        - 4: setText(findTestObject("input_username"), varPassword)
+2025-11-27 22:15:42.652 DEBUG testcase.TC_Login                        - 5: click(findTestObject("btn_login"))
+2025-11-27 22:15:43.112 DEBUG testcase.TC_Login                        - 6: closeBrowser()
+2025-11-27 22:15:43.317 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/TC_Login
+2025-11-27 22:15:43.332 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-27 22:15:43.332 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/TC_Login
+2025-11-27 22:15:43.342 INFO  c.k.katalon.core.main.TestCaseExecutor   - varUsername = performance_glitch_user
+2025-11-27 22:15:43.342 INFO  c.k.katalon.core.main.TestCaseExecutor   - varPassword = secret_sauce
+2025-11-27 22:15:43.344 DEBUG testcase.TC_Login                        - 1: openBrowser("")
+2025-11-27 22:15:43.347 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-11-27 22:15:43.348 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Nov 27, 2025 10:15:44 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 142, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 142
+2025-11-27 22:15:44.272 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a217ab56bc5da4b3117032c171d8e5c9
+2025-11-27 22:15:44.273 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 142.0.7444.176
+2025-11-27 22:15:44.274 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-11-27 22:15:44.274 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-11-27 22:15:44.277 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-11-27 22:15:44.309 DEBUG testcase.TC_Login                        - 2: navigateToUrl("https://www.saucedemo.com/")
+2025-11-27 22:15:44.826 DEBUG testcase.TC_Login                        - 3: setText(findTestObject("input_username"), varUsername)
+2025-11-27 22:15:46.869 DEBUG testcase.TC_Login                        - 4: setText(findTestObject("input_username"), varPassword)
+2025-11-27 22:15:47.572 DEBUG testcase.TC_Login                        - 5: click(findTestObject("btn_login"))
+2025-11-27 22:15:47.921 DEBUG testcase.TC_Login                        - 6: closeBrowser()
+2025-11-27 22:15:48.147 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/TC_Login
+2025-11-27 22:15:48.176 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2025-11-27 22:15:48.176 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/TS_Login_DDT
+2025-11-27 22:15:48.176 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

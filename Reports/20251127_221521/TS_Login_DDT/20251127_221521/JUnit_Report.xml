@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="TS_Login_DDT" time="23.513" tests="4" failures="0" errors="0">
+   <testsuite name="TS_Login_DDT" tests="4" failures="0" errors="0" time="23.513" skipped="0" timestamp="2025-11-27T15:15:24.634Z" hostname="aslam - Aslamrf" id="Test Suites/TS_Login_DDT">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\Users\\aslam\\git\\Katalon-SauceDemo-DDT\\Reports\\20251127_221521\\TS_Login_DDT\\20251127_221521"/>
+         <property name="logFiles" value="C:\\Users\\aslam\\git\\Katalon-SauceDemo-DDT\\Reports\\20251127_221521\\TS_Login_DDT\\20251127_221521\\console0.log, C:\\Users\\aslam\\git\\Katalon-SauceDemo-DDT\\Reports\\20251127_221521\\TS_Login_DDT\\20251127_221521\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="hostName" value="aslam - Aslamrf"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="10.3.2.0"/>
+         <property name="browser" value="Chrome 142.0.7444.176"/>
+         <property name="userFullName" value="Aslam Rizky"/>
+         <property name="hostAddress" value="192.168.1.9"/>
+         <property name="sessionId" value="a217ab56bc5da4b3117032c171d8e5c9"/>
+         <property name="projectName" value="Katalon-SauceDemo-DDT"/>
+         <property name="seleniumVersion" value="4.28.1"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/TC_Login" time="7.308" classname="Test Cases/TC_Login" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"varUsername":"standard_user","varPassword":"secret_sauce"}]]></property>
+         </properties>
+         <system-out><![CDATA[27-11-2025T22:15:25 - [TEST_CASE][PASSED] - Test Cases/TC_Login: Test Cases/TC_Login
+
+27-11-2025T22:15:25 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+27-11-2025T22:15:26 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+27-11-2025T22:15:26 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+27-11-2025T22:15:28 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+27-11-2025T22:15:28 - [TEST_STEP][PASSED] - navigateToUrl("https://www.saucedemo.com/"): Navigate to 'https://www.saucedemo.com/' successfully
+
+27-11-2025T22:15:29 - [MESSAGE][PASSED] - Navigate to 'https://www.saucedemo.com/' successfully
+
+27-11-2025T22:15:29 - [TEST_STEP][PASSED] - setText(findTestObject("input_username"), varUsername): Text 'standard_user' is set on object 'Object Repository/input_username'
+
+27-11-2025T22:15:31 - [MESSAGE][PASSED] - Text 'standard_user' is set on object 'Object Repository/input_username'
+
+27-11-2025T22:15:31 - [TEST_STEP][PASSED] - setText(findTestObject("input_username"), varPassword): Text 'secret_sauce' is set on object 'Object Repository/input_username'
+
+27-11-2025T22:15:32 - [MESSAGE][PASSED] - Text 'secret_sauce' is set on object 'Object Repository/input_username'
+
+27-11-2025T22:15:32 - [TEST_STEP][PASSED] - click(findTestObject("btn_login")): Object: 'Object Repository/btn_login' is clicked on
+
+27-11-2025T22:15:32 - [MESSAGE][PASSED] - Object: 'Object Repository/btn_login' is clicked on
+
+27-11-2025T22:15:32 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+27-11-2025T22:15:32 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC_Login" time="5.233" classname="Test Cases/TC_Login" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"varUsername":"locked_out_user","varPassword":"secret_sauce"}]]></property>
+         </properties>
+         <system-out><![CDATA[27-11-2025T22:15:32 - [TEST_CASE][PASSED] - Test Cases/TC_Login: Test Cases/TC_Login
+
+27-11-2025T22:15:32 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+27-11-2025T22:15:32 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+27-11-2025T22:15:32 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+27-11-2025T22:15:33 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+27-11-2025T22:15:33 - [TEST_STEP][PASSED] - navigateToUrl("https://www.saucedemo.com/"): Navigate to 'https://www.saucedemo.com/' successfully
+
+27-11-2025T22:15:34 - [MESSAGE][PASSED] - Navigate to 'https://www.saucedemo.com/' successfully
+
+27-11-2025T22:15:34 - [TEST_STEP][PASSED] - setText(findTestObject("input_username"), varUsername): Text 'locked_out_user' is set on object 'Object Repository/input_username'
+
+27-11-2025T22:15:36 - [MESSAGE][PASSED] - Text 'locked_out_user' is set on object 'Object Repository/input_username'
+
+27-11-2025T22:15:36 - [TEST_STEP][PASSED] - setText(findTestObject("input_username"), varPassword): Text 'secret_sauce' is set on object 'Object Repository/input_username'
+
+27-11-2025T22:15:37 - [MESSAGE][PASSED] - Text 'secret_sauce' is set on object 'Object Repository/input_username'
+
+27-11-2025T22:15:37 - [TEST_STEP][PASSED] - click(findTestObject("btn_login")): Object: 'Object Repository/btn_login' is clicked on
+
+27-11-2025T22:15:37 - [MESSAGE][PASSED] - Object: 'Object Repository/btn_login' is clicked on
+
+27-11-2025T22:15:37 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+27-11-2025T22:15:37 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC_Login" time="5.317" classname="Test Cases/TC_Login" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"varUsername":"problem_user","varPassword":"secret_sauce"}]]></property>
+         </properties>
+         <system-out><![CDATA[27-11-2025T22:15:38 - [TEST_CASE][PASSED] - Test Cases/TC_Login: Test Cases/TC_Login
+
+27-11-2025T22:15:38 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+27-11-2025T22:15:38 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+27-11-2025T22:15:38 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+27-11-2025T22:15:38 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+27-11-2025T22:15:38 - [TEST_STEP][PASSED] - navigateToUrl("https://www.saucedemo.com/"): Navigate to 'https://www.saucedemo.com/' successfully
+
+27-11-2025T22:15:39 - [MESSAGE][PASSED] - Navigate to 'https://www.saucedemo.com/' successfully
+
+27-11-2025T22:15:39 - [TEST_STEP][PASSED] - setText(findTestObject("input_username"), varUsername): Text 'problem_user' is set on object 'Object Repository/input_username'
+
+27-11-2025T22:15:41 - [MESSAGE][PASSED] - Text 'problem_user' is set on object 'Object Repository/input_username'
+
+27-11-2025T22:15:41 - [TEST_STEP][PASSED] - setText(findTestObject("input_username"), varPassword): Text 'secret_sauce' is set on object 'Object Repository/input_username'
+
+27-11-2025T22:15:42 - [MESSAGE][PASSED] - Text 'secret_sauce' is set on object 'Object Repository/input_username'
+
+27-11-2025T22:15:42 - [TEST_STEP][PASSED] - click(findTestObject("btn_login")): Object: 'Object Repository/btn_login' is clicked on
+
+27-11-2025T22:15:43 - [MESSAGE][PASSED] - Object: 'Object Repository/btn_login' is clicked on
+
+27-11-2025T22:15:43 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+27-11-2025T22:15:43 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC_Login" time="4.814" classname="Test Cases/TC_Login" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"varUsername":"performance_glitch_user","varPassword":"secret_sauce"}]]></property>
+         </properties>
+         <system-out><![CDATA[27-11-2025T22:15:43 - [TEST_CASE][PASSED] - Test Cases/TC_Login: Test Cases/TC_Login
+
+27-11-2025T22:15:43 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+27-11-2025T22:15:43 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+27-11-2025T22:15:43 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+27-11-2025T22:15:44 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+27-11-2025T22:15:44 - [TEST_STEP][PASSED] - navigateToUrl("https://www.saucedemo.com/"): Navigate to 'https://www.saucedemo.com/' successfully
+
+27-11-2025T22:15:44 - [MESSAGE][PASSED] - Navigate to 'https://www.saucedemo.com/' successfully
+
+27-11-2025T22:15:44 - [TEST_STEP][PASSED] - setText(findTestObject("input_username"), varUsername): Text 'performance_glitch_user' is set on object 'Object Repository/input_username'
+
+27-11-2025T22:15:46 - [MESSAGE][PASSED] - Text 'performance_glitch_user' is set on object 'Object Repository/input_username'
+
+27-11-2025T22:15:46 - [TEST_STEP][PASSED] - setText(findTestObject("input_username"), varPassword): Text 'secret_sauce' is set on object 'Object Repository/input_username'
+
+27-11-2025T22:15:47 - [MESSAGE][PASSED] - Text 'secret_sauce' is set on object 'Object Repository/input_username'
+
+27-11-2025T22:15:47 - [TEST_STEP][PASSED] - click(findTestObject("btn_login")): Object: 'Object Repository/btn_login' is clicked on
+
+27-11-2025T22:15:47 - [MESSAGE][PASSED] - Object: 'Object Repository/btn_login' is clicked on
+
+27-11-2025T22:15:47 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+27-11-2025T22:15:48 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[27-11-2025T22:15:24 - [TEST_SUITE][PASSED] - TS_Login_DDT: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

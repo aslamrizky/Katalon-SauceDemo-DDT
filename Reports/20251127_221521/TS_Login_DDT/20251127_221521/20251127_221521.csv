@@ -1,0 +1,38 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS_Login_DDT,Chrome 142.0.7444.176,,,27-11-2025 22:15:24,27-11-2025 22:15:48,"23,543s",PASSED
+,,,,,,,
+Test Cases/TC_Login,Chrome 142.0.7444.176,,,27-11-2025 22:15:25,27-11-2025 22:15:32,"7,308s",PASSED
+"DATA BINDING - {""varUsername"":""standard_user"",""varPassword"":""secret_sauce""}",,,,,,,
+"openBrowser("""")",Chrome 142.0.7444.176,,,27-11-2025 22:15:25,27-11-2025 22:15:28,"2,455s",PASSED
+"navigateToUrl(""https://www.saucedemo.com/"")",Chrome 142.0.7444.176,,,27-11-2025 22:15:28,27-11-2025 22:15:29,"0,709s",PASSED
+"setText(findTestObject(""input_username""), varUsername)",Chrome 142.0.7444.176,,,27-11-2025 22:15:29,27-11-2025 22:15:31,"2,266s",PASSED
+"setText(findTestObject(""input_username""), varPassword)",Chrome 142.0.7444.176,,,27-11-2025 22:15:31,27-11-2025 22:15:32,"0,831s",PASSED
+"click(findTestObject(""btn_login""))",Chrome 142.0.7444.176,,,27-11-2025 22:15:32,27-11-2025 22:15:32,"0,377s",PASSED
+closeBrowser(),Chrome 142.0.7444.176,,,27-11-2025 22:15:32,27-11-2025 22:15:32,"0,233s",PASSED
+,,,,,,,
+Test Cases/TC_Login,Chrome 142.0.7444.176,,,27-11-2025 22:15:32,27-11-2025 22:15:37,"5,233s",PASSED
+"DATA BINDING - {""varUsername"":""locked_out_user"",""varPassword"":""secret_sauce""}",,,,,,,
+"openBrowser("""")",Chrome 142.0.7444.176,,,27-11-2025 22:15:32,27-11-2025 22:15:33,"1,080s",PASSED
+"navigateToUrl(""https://www.saucedemo.com/"")",Chrome 142.0.7444.176,,,27-11-2025 22:15:33,27-11-2025 22:15:34,"0,542s",PASSED
+"setText(findTestObject(""input_username""), varUsername)",Chrome 142.0.7444.176,,,27-11-2025 22:15:34,27-11-2025 22:15:36,"2,189s",PASSED
+"setText(findTestObject(""input_username""), varPassword)",Chrome 142.0.7444.176,,,27-11-2025 22:15:36,27-11-2025 22:15:37,"0,798s",PASSED
+"click(findTestObject(""btn_login""))",Chrome 142.0.7444.176,,,27-11-2025 22:15:37,27-11-2025 22:15:37,"0,403s",PASSED
+closeBrowser(),Chrome 142.0.7444.176,,,27-11-2025 22:15:37,27-11-2025 22:15:37,"0,206s",PASSED
+,,,,,,,
+Test Cases/TC_Login,Chrome 142.0.7444.176,,,27-11-2025 22:15:38,27-11-2025 22:15:43,"5,317s",PASSED
+"DATA BINDING - {""varUsername"":""problem_user"",""varPassword"":""secret_sauce""}",,,,,,,
+"openBrowser("""")",Chrome 142.0.7444.176,,,27-11-2025 22:15:38,27-11-2025 22:15:38,"0,952s",PASSED
+"navigateToUrl(""https://www.saucedemo.com/"")",Chrome 142.0.7444.176,,,27-11-2025 22:15:38,27-11-2025 22:15:39,"0,555s",PASSED
+"setText(findTestObject(""input_username""), varUsername)",Chrome 142.0.7444.176,,,27-11-2025 22:15:39,27-11-2025 22:15:41,"2,251s",PASSED
+"setText(findTestObject(""input_username""), varPassword)",Chrome 142.0.7444.176,,,27-11-2025 22:15:41,27-11-2025 22:15:42,"0,883s",PASSED
+"click(findTestObject(""btn_login""))",Chrome 142.0.7444.176,,,27-11-2025 22:15:42,27-11-2025 22:15:43,"0,459s",PASSED
+closeBrowser(),Chrome 142.0.7444.176,,,27-11-2025 22:15:43,27-11-2025 22:15:43,"0,203s",PASSED
+,,,,,,,
+Test Cases/TC_Login,Chrome 142.0.7444.176,,,27-11-2025 22:15:43,27-11-2025 22:15:48,"4,814s",PASSED
+"DATA BINDING - {""varUsername"":""performance_glitch_user"",""varPassword"":""secret_sauce""}",,,,,,,
+"openBrowser("""")",Chrome 142.0.7444.176,,,27-11-2025 22:15:43,27-11-2025 22:15:44,"0,966s",PASSED
+"navigateToUrl(""https://www.saucedemo.com/"")",Chrome 142.0.7444.176,,,27-11-2025 22:15:44,27-11-2025 22:15:44,"0,515s",PASSED
+"setText(findTestObject(""input_username""), varUsername)",Chrome 142.0.7444.176,,,27-11-2025 22:15:44,27-11-2025 22:15:46,"2,042s",PASSED
+"setText(findTestObject(""input_username""), varPassword)",Chrome 142.0.7444.176,,,27-11-2025 22:15:46,27-11-2025 22:15:47,"0,703s",PASSED
+"click(findTestObject(""btn_login""))",Chrome 142.0.7444.176,,,27-11-2025 22:15:47,27-11-2025 22:15:47,"0,350s",PASSED
+closeBrowser(),Chrome 142.0.7444.176,,,27-11-2025 22:15:47,27-11-2025 22:15:48,"0,224s",PASSED

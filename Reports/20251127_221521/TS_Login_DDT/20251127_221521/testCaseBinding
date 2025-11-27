@@ -1,0 +1,4 @@
+{"testCaseName":"Test Cases/TC_Login","testCaseId":"Test Cases/TC_Login","iterationVariableName":"","bindedValues":{"varUsername":"\u0027standard_user\u0027","varPassword":"\u0027secret_sauce\u0027"}}
+{"testCaseName":"Test Cases/TC_Login","testCaseId":"Test Cases/TC_Login","iterationVariableName":"","bindedValues":{"varUsername":"\u0027locked_out_user\u0027","varPassword":"\u0027secret_sauce\u0027"}}
+{"testCaseName":"Test Cases/TC_Login","testCaseId":"Test Cases/TC_Login","iterationVariableName":"","bindedValues":{"varUsername":"\u0027problem_user\u0027","varPassword":"\u0027secret_sauce\u0027"}}
+{"testCaseName":"Test Cases/TC_Login","testCaseId":"Test Cases/TC_Login","iterationVariableName":"","bindedValues":{"varUsername":"\u0027performance_glitch_user\u0027","varPassword":"\u0027secret_sauce\u0027"}}
